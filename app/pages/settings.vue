@@ -469,7 +469,7 @@ const visibleLanguages = computed(() => {
     ? localeItems.value.filter(l => `${l.label} ${l.local} ${l.value}`.toLowerCase().includes(q))
     : localeItems.value
 })
-const onLocaleChange = (code: string) => setLocale(code as 'en' | 'pl' | 'de' | 'es' | 'fr' | 'zh' | 'ru')
+const onLocaleChange = (code: string) => setLocale(code as 'hy' | 'en' | 'pl' | 'de' | 'es' | 'fr' | 'zh' | 'ru')
 
 const avatarUrl = (acc: Account) =>
   acc.kind === 'microsoft' ? `https://crafatar.com/avatars/${acc.uuid}?overlay` : undefined
