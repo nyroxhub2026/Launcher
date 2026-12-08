@@ -7,7 +7,7 @@
 
   Խաղա Minecraft, կառավարիր տարբերակները, մոդերը, ռեսուրսների փաթեթներն ու աշխարհները մեկ վայրից։
 
-  [YouTube — ArmZone_YT](https://www.youtube.com/@ArmZone_YT)
+  [YouTube — ArmZone_YT](https://www.youtube.com/@ArmZoneYT)
 </div>
 
 ---
@@ -26,7 +26,7 @@ ArmZone Launcher-ը համակարգչի համար նախատեսված Minecra
 
 ## Հղումներ
 
-- [ArmZone_YT](https://www.youtube.com/@ArmZone_YT)
+- [ArmZone_YT](https://www.youtube.com/@ArmZoneYT)
 
 ## Նշում
 
