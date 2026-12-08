@@ -54,7 +54,7 @@
   "bundle": {
     "active": true,
     "category": "Game",
-    "createUpdaterArtifacts": true,
+    "createUpdaterArtifacts": false,
     "targets": "all",
     "icon": [
       "icons/32x32.png",
