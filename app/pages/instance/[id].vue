@@ -78,6 +78,9 @@
                 @click="stopInstance(true)"
               />
             </template>
+            <span v-if="showArmeniaFlag" class="inline-flex items-center gap-1 rounded-lg border border-sky-400/30 bg-sky-400/10 px-2.5 py-2 text-sm font-semibold text-sky-100" title="Հայաստան">
+              🇦🇲 <span>Հայաստան</span>
+            </span>
             <UButton
               v-else
               size="lg"
@@ -600,7 +603,11 @@ function confirmLaunch() {
   pendingQuickPlay = undefined
 }
 
-const play = () => launchWith()
+const showArmeniaFlag = ref(true)
+const play = () => {
+  showArmeniaFlag.value = false
+  return launchWith()
+}
 const handleQuickPlay = (qp: QuickPlay) => launchWith(qp)
 
 async function createShortcut() {
