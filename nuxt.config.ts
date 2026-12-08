@@ -49,9 +49,10 @@ export default defineNuxtConfig({
 
   i18n: {
     strategy: 'no_prefix',
-    defaultLocale: 'en',
+    defaultLocale: 'hy',
     lazy: true,
     locales: [
+      { code: 'hy', name: 'Հայերեն', file: 'hy.json' },
       { code: 'en', name: 'English', file: 'en.json' },
       { code: 'pl', name: 'Polski', file: 'pl.json' },
       { code: 'de', name: 'Deutsch', file: 'de.json' },
@@ -63,7 +64,7 @@ export default defineNuxtConfig({
 
     detectBrowserLanguage: {
       useCookie: true,
-      cookieKey: 'spectra_locale',
+      cookieKey: 'armzone_locale',
       fallbackLocale: 'en',
       alwaysRedirect: false,
     },
