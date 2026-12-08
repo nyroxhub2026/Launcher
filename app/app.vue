@@ -8,7 +8,7 @@
         @pointerdown.self.stop
       >
         <div v-if="!isMac" data-tauri-drag-region class="flex w-16 shrink-0 justify-center">
-          <img src="/logo-transparent.png" alt="" class="pointer-events-none h-5 object-contain" />
+          <img src="/logo-transparent.png" alt="ArmZone Launcher" class="pointer-events-none h-7 w-7 object-contain" />
         </div>
         <span v-if="isContentWindow || booting" data-tauri-drag-region class="truncate font-medium text-highlighted">{{ windowTitle }}</span>
         <UInput
@@ -113,7 +113,7 @@ const windowTitle = computed(() => {
   }
   if (isConsoleWindow.value) return t('logs.window')
   if (route.path.startsWith('/create')) return t('create.title')
-  return isContentWindow.value ? 'Spectra — content' : 'Spectra Launcher'
+  return isContentWindow.value ? 'ArmZone Launcher — բովանդակություն' : 'ArmZone Launcher'
 })
 
 const librarySearch = useState('library-search', () => '')
