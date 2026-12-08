@@ -137,3 +137,8 @@ a { text-underline-offset: 3px; }
 .mk-md hr { border: 0; border-top: 1px solid var(--ui-border); margin: 1em 0; }
 .mk-md table { border-collapse: collapse; margin: 0.7em 0; display: block; overflow-x: auto; }
 .mk-md th, .mk-md td { border: 1px solid var(--ui-border); padding: 0.3em 0.6em; }
+
+
+/* ArmZone ձմեռային շեշտադրումներ՝ պահպանելով սկզբնական դասավորությունը։ */
+:root { --ui-color-primary-500: #18bfff; --ui-color-primary-600: #0789d5; }
+body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 80; opacity: .16; background-image: radial-gradient(circle, rgba(220,245,255,.85) 1px, transparent 1.8px), radial-gradient(circle, rgba(120,205,255,.65) 1px, transparent 1.8px); background-size: 83px 83px, 127px 127px; background-position: 0 0, 37px 61px; }
