@@ -78,9 +78,6 @@
                 @click="stopInstance(true)"
               />
             </template>
-            <span v-if="showArmeniaFlag" class="inline-flex items-center gap-1 rounded-lg border border-sky-400/30 bg-sky-400/10 px-2.5 py-2 text-sm font-semibold text-sky-100" title="Հայաստան">
-              🇦🇲 <span>Հայաստան</span>
-            </span>
             <UButton
               v-else
               size="lg"
@@ -91,7 +88,8 @@
               @click="play"
             >
               <template #leading>
-                <svg v-if="!isBusy" class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg>
+                <span v-if="showArmeniaFlag" class="text-lg leading-none" title="Հայաստան">🇦🇲</span>
+                <svg v-else-if="!isBusy" class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg>
               </template>
             </UButton>
           </div>
