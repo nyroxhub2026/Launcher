@@ -1,8 +1,8 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "Spectra Launcher",
+  "productName": "ArmZone Launcher",
   "version": "1.1.2",
-  "identifier": "pl.makoto.spectra-launcher",
+  "identifier": "am.armzone.launcher",
   "build": {
     "frontendDist": "../.output/public",
     "devUrl": "http://localhost:3000",
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "Spectra Launcher",
+        "title": "ArmZone Launcher",
         "width": 1470,
         "height": 860,
         "resizable": true,
