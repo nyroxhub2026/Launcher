@@ -53,13 +53,6 @@ export default defineNuxtConfig({
     lazy: true,
     locales: [
       { code: 'hy', name: 'Հայերեն', file: 'hy.json' },
-      { code: 'en', name: 'English', file: 'en.json' },
-      { code: 'pl', name: 'Polski', file: 'pl.json' },
-      { code: 'de', name: 'Deutsch', file: 'de.json' },
-      { code: 'es', name: 'Español', file: 'es.json' },
-      { code: 'fr', name: 'Français', file: 'fr.json' },
-      { code: 'zh', name: '中文', file: 'zh.json' },
-      { code: 'ru', name: 'Русский', file: 'ru.json' },
     ],
 
     detectBrowserLanguage: {
