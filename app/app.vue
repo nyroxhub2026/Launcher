@@ -37,7 +37,7 @@
           <template v-if="!isContentWindow && !booting">
             <AddonSlot name="titlebar" variant="icon" />
             <TitlebarActivity />
-            <AccountButton v-if="!spectra.hasRail.value" />
+            <!-- ArmZone Launcher does not require a Spectra website account. -->
           </template>
           <WindowControls v-if="!isMac" />
         </div>
